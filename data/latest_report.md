@@ -1,6 +1,6 @@
 # GPU Rental Price Demand Signal
 
-Generated: 2026-12-16 06:56:55Z
+Generated: 2026-12-16 22:09:11Z
 
 Interpretation: rising GPU rental prices can suggest expanding AI compute demand, especially when marketplace availability is flat or falling. Falling prices usually point to softer demand, more supply, or a shift in GPU mix.
 
